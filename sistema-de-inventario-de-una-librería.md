@@ -1,0 +1,1 @@
+mi sistema tendrá un inicio de sesión registros usuario, menú de opciones donde el administrador podrá elegir entre agregar un nuevo usuario agregar nuevos productos , stock de almacén, tipos de usuario y base de datos donde se va almacenar los productos también tener ciertos beneficios como administrador  ala base de datos y el empleado  tener ciertos limites a los datos.
